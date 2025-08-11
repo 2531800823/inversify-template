@@ -1,13 +1,13 @@
-# ts-node-template
+# inversify-template
 
 ## 安装
 
 ```bash
-npm install
+pnpm install
 ```
 
 ## 运行
 
 ```bash
-npm run dev
+pnpm run dev
 ```
